@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SciBinarization", "SciBinarizationDemo\SciBinarizationDemo.vcxproj", "{CB62ACFD-9138-41EB-96A4-7C18FE144903}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SciimgBinarizationDemo", "SciimgBinarizationDemo\SciimgBinarizationDemo.vcxproj", "{F5345C28-81B8-46D6-AB8D-B249D6EECFE5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CB62ACFD-9138-41EB-96A4-7C18FE144903}.Debug|x64.ActiveCfg = Debug|x64
+		{CB62ACFD-9138-41EB-96A4-7C18FE144903}.Debug|x64.Build.0 = Debug|x64
+		{CB62ACFD-9138-41EB-96A4-7C18FE144903}.Release|x64.ActiveCfg = Release|x64
+		{CB62ACFD-9138-41EB-96A4-7C18FE144903}.Release|x64.Build.0 = Release|x64
+		{F5345C28-81B8-46D6-AB8D-B249D6EECFE5}.Debug|x64.ActiveCfg = Debug|x64
+		{F5345C28-81B8-46D6-AB8D-B249D6EECFE5}.Debug|x64.Build.0 = Debug|x64
+		{F5345C28-81B8-46D6-AB8D-B249D6EECFE5}.Release|x64.ActiveCfg = Release|x64
+		{F5345C28-81B8-46D6-AB8D-B249D6EECFE5}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7B1B6F4B-BDF0-4CD5-B151-68839C4B0A0E}
+	EndGlobalSection
+EndGlobal
